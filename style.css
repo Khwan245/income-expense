@@ -1,0 +1,18 @@
+body{
+    font-family: sans-serif;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 16px;
+}
+label,input,select,button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+label { margin-top: 12px;}
+
+input,select,button{
+    font-size: 16px;
+    padding: 12px;
+}
+button{margin-top: 20px; background: seagreen;color: white;border: none;}

@@ -4,8 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ร้านป้าแดง</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>ร้านป้าแดง</h1>
+    <form>
+        <label for="amount">จำนวนเงิน (บาท)</label>
+        <input type="number" id="amount" step="0.01" min="0.01">
+        <label for="type">ประเภท</label>
+        <select id="type">
+            <option value="income">รายรับ</option>
+            <option value="expense">รายจ่าย</option>
+        </select>
+        <label for="category">หมวด</label>
+        <input type="text" id="category">
+        <label for="date">วันที่</label>
+        <input type="date" id="date">
+        <button>บันทึก</button>
+    </form>
 </body>
 </html>
